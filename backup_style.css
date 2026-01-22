@@ -1,0 +1,90 @@
+body{
+    background-color: #e6e9eb;
+    display: flex;
+}
+#sidebar{
+    background-color: white;
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 16rem;
+    border-right-style: solid;
+    border-right-width: 1px;
+    border-right-color: rgb(214, 214, 214);
+}
+#HomeButton{
+    display: flex;
+    background-color: rgb(0, 110, 255);
+    border-radius: 10px;
+    width: 2.2rem;
+    height: 2.2rem;
+    align-items: center;
+    justify-content: center;
+    margin-left: 15px;
+}
+.main{
+    margin-left: 16rem;
+    padding-left: 1.5rem;
+}
+#HomeIcon{
+    width: 20px;
+    height: 20px; 
+}
+#SidebarHigh{
+    display:flex;
+    align-items: center;
+    height: 9%;
+    width: 100%;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(214, 214, 214);
+    border-bottom-width: 1px;
+}
+#SidebarTitle{
+    display: flex;
+    height:4rem;
+    width: 9.5rem;
+    align-items: center;
+    justify-content: left;
+    font-size: 0.75rem;
+    padding-left: 0.7rem;
+}
+
+#ToutVoir {
+    display: flex;
+    height: 6%;
+    width: 13rem;
+    margin-top: 2rem;
+    margin-left: 1.4rem;
+    margin-right: 1.4rem;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+h1, #sidebarhigh {
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 650;
+  font-style: normal;
+  font-variation-settings:
+    "GRAD" 0;
+}
+
+.SidebarLinks {
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: 0.4rem;
+  color: rgb(61, 61, 61);
+  text-decoration: none;
+  font-style: normal;
+  
+  font-variation-settings:
+    "GRAD" 0;
+}
+
+#ToutVoir:hover {
+    background-color:  rgba(114, 114, 114, 0.322);
+    color: rgb(55, 116, 207);
+}
