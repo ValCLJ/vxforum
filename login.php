@@ -1,3 +1,5 @@
+<?php require_once(__DIR__ . "/mysqli_connect.php"); ?>
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -15,14 +17,10 @@
                 <p class="authpage-subtitle">Connectez-vous à VxLog pour participer aux discussions.</p>
             </div>
 
-            <form class="authpage-form" action="votre_script_connexion.php" method="POST">
+            <form class="authpage-form" action="login_script.php" method="POST">
                 <div class="authpage-group">
                     <label class="authpage-label">Adresse Email</label>
                     <input type="email" name="email" class="authpage-input" placeholder="nom@exemple.com" required>
-                </div>
-                <div class="authpage-group">
-                    <label class="authpage-label">Nom d'utilisateur</label>
-                    <input type="text" name="username" class="authpage-input" placeholder="Votre pseudo" required>
                 </div>
                 <div class="authpage-group">
                     <label class="authpage-label">Mot de passe</label>
